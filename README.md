@@ -14,7 +14,7 @@ Each method directory contains `request_{1,2,3}/` subdirectories, each with `rem
 
 ```
 supplementary/
-├── original/                        # Pre-trained model (no unlearning)
+├── source/                        # Source Audio used as input to generate following audios
 │   ├── remain/
 │   └── forget/
 ├── TGU/
